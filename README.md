@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000) (or the port shown in the terminal, e.g. http://localhost:3002 if 3000 is in use).
 
 ## Customisation
 
